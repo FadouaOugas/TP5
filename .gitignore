@@ -37,3 +37,10 @@ build/
 
 ### Mac OS ###
 .DS_Store
+
+### Project specific ###
+lib/
+target/
+download-deps.ps1
+*.tmp
+*.temp
